@@ -54,6 +54,4 @@ Minecraft の `mods` フォルダへ入れて起動してください。
 
 ## ライセンス
 
-All Rights Reserved.
-
-改変・再配布したい場合は作者に一声かけてください。許可します。
+本Mod独自のコードは [MIT License](LICENSE) です。著作権表示とライセンス本文を保持すれば、改変・再配布・販売に事前連絡は不要です。Forge、Minecraft、Gradle Wrapperなど第三者の著作物には、それぞれの条件が適用されます。
