@@ -18,4 +18,4 @@ Build with JDK 17 in this folder:
 ./gradlew build
 ```
 
-License: All Rights Reserved. Contact the author to modify or redistribute — permission will be given when asked.
+License: [MIT](LICENSE) for original project code. Third-party components retain their own terms.
